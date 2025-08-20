@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background: #ced8ff;
+  transition: 0.5s;
+}
+img {
+  max-width: 50px; /* cap so it won't stretch too big */
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.container.dark {
+  background: #222;
+}
